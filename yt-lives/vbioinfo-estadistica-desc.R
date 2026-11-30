@@ -6,7 +6,7 @@ if ( !requireNamespace( package = "pacman" ) )
 # load packages
 pacman::p_load( "vroom", "dplyr", "ggplot2" )
 
-delivery.df <- vroom( file = "" ) |> 
+delivery.df <- vroom( file = "https://data.biofreelancer.com/can" ) |> 
   as_tibble( )
 
 # ver la estructura de la tabla
