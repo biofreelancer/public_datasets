@@ -1,0 +1,301 @@
+indice_biocancer,status_cancer,edad,paquetes_anio,habito,densidad_tisular,tasa_respiracion,co2_exhalado,severidad_sintomas,centro_salud
+33.11,Sano,44,0.0,No fumador,39.2,12.8,34.3,Ninguno,Hospital A
+73.87,Cancer,58,11.0,Exfumador,73.4,23.4,47.2,Moderado,Hospital B
+66.24,Cancer,63,88.5,Fumador,66.7,20.8,44.2,Moderado,Hospital B
+37.46,Sano,55,0.0,No fumador,33.9,15.3,38.7,Ninguno,Hospital B
+44.58,Sano,45,96.0,Fumador,36.3,13.0,,Leve,Hospital C
+43.25,Sano,59,0.0,No fumador,35.5,13.6,38.4,,Hospital C
+33.87,Sano,48,0.0,No fumador,40.3,12.2,37.0,Ninguno,Hospital B
+77.67,Cancer,64,112.4,Fumador,73.8,22.5,,,Hospital A
+67.22,Cancer,58,8.9,Exfumador,65.0,18.2,44.7,Leve,Hospital C
+67.54,Cancer,66,12.2,Fumador,66.1,20.1,44.8,Moderado,Hospital A
+31.97,Sano,63,0.0,No fumador,29.6,15.0,36.3,,Hospital B
+64.04,Cancer,62,23.8,Fumador,64.2,20.6,43.9,,Hospital A
+63.72,Cancer,69,10.2,Exfumador,64.4,22.6,47.3,Moderado,Hospital A
+62.74,Sano,69,0.0,No fumador,50.3,18.2,45.0,Moderado,Hospital C
+46.6,Sano,47,22.9,Fumador,32.4,16.2,40.6,Ninguno,Hospital C
+44.74,Sano,69,0.0,No fumador,41.2,12.5,34.7,Ninguno,Hospital C
+39.1,Sano,59,18.9,Exfumador,32.0,16.0,38.6,Ninguno,Hospital B
+40.72,Sano,48,0.0,No fumador,36.5,16.7,41.0,Ninguno,Hospital A
+39.74,Sano,59,10.4,Exfumador,43.0,14.7,41.1,Ninguno,Hospital A
+45.75,Sano,62,0.0,No fumador,41.0,15.2,43.5,,Hospital A
+67.99,Cancer,77,6.7,Fumador,69.7,23.4,48.4,,Hospital B
+40.21,Sano,39,0.0,No fumador,33.2,10.7,34.2,,Hospital C
+40.94,Sano,46,0.0,No fumador,40.0,14.2,35.3,,Hospital B
+45.37,Sano,51,0.0,No fumador,48.0,14.1,43.1,,Hospital A
+51.82,Sano,52,0.0,No fumador,35.2,17.1,38.2,,Hospital C
+80.21,Cancer,73,14.0,Fumador,76.0,20.1,48.0,Leve,Hospital C
+33.33,Sano,55,0.0,No fumador,32.6,14.0,37.2,,Hospital B
+42.67,Sano,41,8.8,Exfumador,39.7,14.3,36.9,Ninguno,Hospital B
+39.51,Sano,56,0.0,No fumador,40.6,16.3,38.0,,Hospital B
+36.98,Sano,58,0.0,No fumador,31.5,14.2,44.4,,Hospital A
+61.56,Cancer,58,24.4,Fumador,66.1,18.9,44.3,,Hospital B
+50.1,Sano,63,15.4,Exfumador,40.9,14.0,38.2,,Hospital C
+41.81,Sano,61,0.0,No fumador,30.8,16.2,42.8,Leve,Hospital A
+70.73,Cancer,55,10.8,Exfumador,62.4,24.5,48.5,,Hospital A
+73.32,Cancer,77,0.0,No fumador,72.2,23.6,49.1,,Hospital A
+66.52,Cancer,71,2.7,Fumador,69.9,20.9,46.2,,Hospital A
+41.58,Sano,57,3.0,Exfumador,39.1,13.5,36.2,,Hospital C
+44.82,Sano,55,0.0,No fumador,37.1,14.2,41.3,,Hospital C
+67.76,Cancer,65,35.9,Fumador,70.5,18.5,42.7,Ninguno,Hospital B
+31.27,Sano,42,8.6,Exfumador,36.5,14.0,34.2,Leve,Hospital A
+36.66,Sano,43,11.6,Exfumador,30.4,16.9,40.7,Ninguno,Hospital B
+39.43,Sano,62,17.8,Fumador,38.2,12.6,37.1,,Hospital B
+38.55,Sano,185,0.0,No fumador,41.1,13.3,35.1,,Hospital A
+73.96,Cancer,62,0.0,No fumador,67.4,25.1,48.8,Moderado,Hospital B
+35.07,Sano,53,0.0,No fumador,36.7,11.9,34.3,Ninguno,Hospital B
+67.79,Cancer,53,0.0,No fumador,64.5,20.0,48.1,Moderado,Hospital B
+36.18,Sano,61,0.0,No fumador,35.3,13.4,36.2,Ninguno,Hospital B
+42.79,Sano,48,13.9,Fumador,29.1,17.7,,Ninguno,Hospital A
+33.7,Sano,54,0.0,No fumador,33.9,14.0,36.6,Moderado,Hospital B
+37.2,Sano,49,0.0,No fumador,24.2,16.8,42.1,Ninguno,Hospital B
+61.72,Cancer,59,7.9,Exfumador,65.1,20.1,44.0,Grave,Hospital B
+75.02,Cancer,60,26.4,Fumador,63.4,22.9,50.2,Moderado,Hospital C
+60.74,Cancer,59,10.3,Exfumador,53.8,21.8,44.3,,Hospital B
+66.62,Cancer,57,45.0,Fumador,73.3,17.5,44.0,,Hospital A
+45.35,Sano,64,0.0,No fumador,33.2,17.2,42.1,,Hospital A
+68.47,Cancer,57,0.0,No fumador,57.4,23.9,47.9,,Hospital B
+42.34,Sano,51,5.5,Fumador,37.7,15.2,39.1,Leve,Hospital A
+35.19,Sano,49,6.3,Fumador,31.2,15.9,44.1,Leve,Hospital B
+51.35,Sano,66,0.0,No fumador,32.7,15.6,40.3,Ninguno,Hospital C
+39.94,Sano,55,19.5,Fumador,42.7,12.4,34.5,Ninguno,Hospital B
+33.96,Sano,62,15.6,Exfumador,34.0,14.6,35.8,Moderado,Hospital B
+41.9,Sano,40,39.9,Fumador,32.9,16.4,42.1,,Hospital B
+65.73,Cancer,68,6.1,Exfumador,62.5,24.0,50.1,Moderado,Hospital B
+36.72,Sano,61,0.0,No fumador,33.0,13.2,38.9,Ninguno,Hospital B
+39.88,Sano,54,0.0,No fumador,29.7,15.5,36.2,Leve,Hospital C
+30.9,Sano,63,0.2,Exfumador,28.0,14.8,36.1,Grave,Hospital B
+45.76,Sano,48,0.0,No fumador,29.4,14.3,41.3,,Hospital C
+74.88,Cancer,68,0.0,No fumador,64.4,20.4,46.3,Grave,Hospital C
+37.04,Sano,74,0.0,No fumador,30.2,14.9,40.5,Leve,Hospital A
+68.44,Cancer,69,14.8,Fumador,77.6,20.2,42.8,Leve,Hospital A
+66.86,Cancer,58,14.0,Exfumador,75.1,22.9,45.9,Moderado,Hospital A
+38.99,Sano,66,10.1,Exfumador,32.3,15.9,42.8,,Hospital A
+42.63,Sano,67,35.4,Fumador,37.8,15.1,,,Hospital A
+81.73,Cancer,64,0.0,No fumador,75.2,24.1,47.0,Leve,Hospital C
+64.25,Cancer,66,52.3,Fumador,58.8,23.8,46.2,Grave,Hospital A
+71.89,Cancer,57,9.0,Exfumador,73.1,23.1,48.3,,Hospital A
+76.8,Cancer,69,16.2,Fumador,72.7,21.7,45.0,Grave,Hospital C
+27.98,Sano,45,0.0,No fumador,24.1,12.7,34.6,Ninguno,Hospital A
+50.17,Sano,44,4.4,Exfumador,41.2,16.2,37.5,Ninguno,Hospital C
+35.53,Sano,46,2.5,Exfumador,28.9,13.4,36.2,,Hospital A
+60.67,Cancer,59,4.6,Fumador,72.6,20.2,42.3,,Hospital A
+66.32,Cancer,64,13.2,Fumador,61.2,19.7,41.9,,Hospital C
+36.55,Sano,67,0.0,No fumador,40.0,13.3,38.0,,Hospital B
+55.69,Sano,44,21.8,Exfumador,47.1,16.0,40.3,Leve,Hospital C
+41.55,Sano,62,37.9,Fumador,26.3,14.2,39.5,Ninguno,Hospital C
+41.58,Sano,51,6.7,Exfumador,30.1,12.0,31.7,Ninguno,Hospital C
+72.17,Cancer,71,0.0,No fumador,75.7,19.0,43.9,Moderado,Hospital A
+69.28,Cancer,55,88.1,Fumador,69.8,22.0,,Moderado,Hospital A
+80.28,Cancer,68,14.0,Fumador,67.6,24.8,49.6,Moderado,Hospital C
+53.2,Sano,56,25.7,Exfumador,39.1,16.6,43.2,,Hospital C
+45.06,Sano,54,0.0,No fumador,37.4,13.7,39.8,,Hospital C
+67.77,Cancer,58,64.5,Fumador,66.4,20.9,48.2,,Hospital B
+69.43,Cancer,69,14.7,Exfumador,71.0,22.2,47.9,Moderado,Hospital B
+42.46,Sano,75,5.5,Exfumador,27.1,16.2,42.0,Ninguno,Hospital C
+75.74,Cancer,67,0.0,No fumador,73.3,25.0,52.5,,Hospital B
+41.68,Sano,48,7.5,Exfumador,29.6,14.7,40.5,,Hospital C
+49.66,Sano,47,26.8,Fumador,39.3,14.4,35.8,Leve,Hospital C
+29.62,Sano,48,0.0,No fumador,23.0,11.9,31.4,Moderado,Hospital B
+47.55,Sano,47,6.5,Fumador,33.8,16.5,37.1,Grave,Hospital C
+44.21,Sano,64,0.0,No fumador,36.0,13.0,36.3,Ninguno,Hospital C
+33.19,Sano,66,9.8,Fumador,28.3,13.4,38.9,Ninguno,Hospital A
+76.01,Cancer,61,9.1,Fumador,70.4,19.9,,Grave,Hospital C
+43.16,Sano,46,15.5,Exfumador,34.1,15.8,42.5,,Hospital B
+43.46,Sano,57,24.0,Exfumador,39.7,11.8,34.3,Ninguno,Hospital C
+75.24,Cancer,67,38.9,Fumador,68.6,26.3,51.0,Moderado,Hospital A
+46.47,Sano,59,0.0,No fumador,28.8,16.4,38.8,,Hospital C
+37.44,Sano,55,0.0,No fumador,40.8,15.5,35.1,Ninguno,Hospital B
+60.15,Cancer,81,46.4,Fumador,56.8,19.0,44.4,,Hospital A
+51.51,Sano,67,5.1,Exfumador,29.3,15.9,44.6,Ninguno,Hospital C
+39.58,Sano,69,7.8,Exfumador,38.4,12.8,36.6,Ninguno,Hospital A
+34.45,Sano,47,8.3,Exfumador,31.1,17.1,37.0,Ninguno,Hospital A
+43.62,Sano,50,0.0,No fumador,40.2,13.7,39.7,Ninguno,Hospital C
+75.41,Cancer,48,32.6,Fumador,74.3,19.3,40.1,Grave,Hospital C
+64.51,Cancer,56,0.0,No fumador,74.3,19.8,41.7,Ninguno,Hospital B
+67.72,Cancer,49,13.5,Fumador,69.5,21.1,45.7,,Hospital B
+70.96,Cancer,61,0.0,No fumador,73.1,19.7,45.0,,Hospital B
+65.52,Cancer,64,20.3,Exfumador,63.5,23.8,,Moderado,Hospital A
+32.04,Sano,46,0.0,No fumador,33.6,12.3,35.5,Ninguno,Hospital A
+72.68,Cancer,67,29.4,Exfumador,64.7,19.9,46.7,Grave,Hospital C
+50.39,Sano,46,15.2,Exfumador,43.4,15.7,,Ninguno,Hospital C
+74.61,Cancer,71,7.5,Exfumador,68.3,21.1,49.4,Grave,Hospital C
+81.37,Cancer,46,4.7,Exfumador,70.4,22.9,53.1,Grave,Hospital C
+36.47,Sano,48,0.0,No fumador,29.1,15.7,42.1,Ninguno,Hospital A
+36.82,Sano,55,0.0,No fumador,35.1,13.2,36.6,Ninguno,Hospital B
+45.5,Sano,53,0.0,No fumador,34.4,14.7,41.1,,Hospital A
+37.78,Sano,64,0.0,No fumador,27.7,16.6,42.3,,Hospital B
+77.99,Cancer,67,9.1,Fumador,86.8,22.8,49.5,Moderado,Hospital B
+78.47,Cancer,61,2.8,Fumador,55.3,25.3,51.5,,Hospital C
+32.1,Sano,49,8.5,Exfumador,32.3,15.1,37.1,,Hospital B
+30.68,Sano,62,0.0,No fumador,31.4,14.3,35.9,Ninguno,Hospital A
+34.44,Sano,59,0.0,No fumador,34.8,13.6,37.4,Ninguno,Hospital A
+49.9,Sano,70,18.7,Fumador,36.4,16.7,41.6,Ninguno,Hospital C
+32.57,Sano,58,0.0,No fumador,33.3,13.4,35.7,,Hospital B
+22.75,Sano,50,0.0,No fumador,17.0,11.2,35.9,Leve,Hospital A
+66.16,Cancer,71,0.0,No fumador,60.2,21.7,52.2,Ninguno,Hospital A
+37.98,Sano,63,0.0,No fumador,25.4,12.3,31.8,Ninguno,Hospital C
+39.16,Sano,60,0.0,No fumador,32.7,15.7,41.5,,Hospital A
+67.6,Cancer,60,19.4,Exfumador,60.9,120.0,44.7,,Hospital C
+45.72,Sano,63,6.1,Exfumador,25.5,15.6,41.1,,Hospital C
+56.27,Cancer,67,20.4,Fumador,61.2,18.7,42.4,Leve,Hospital A
+56.13,Cancer,72,28.8,Fumador,68.2,17.3,41.5,Moderado,Hospital A
+50.16,Sano,59,15.0,Exfumador,31.6,16.2,41.0,Ninguno,Hospital C
+42.13,Sano,51,17.8,Exfumador,36.9,15.1,38.6,,Hospital B
+36.84,Sano,54,11.9,Exfumador,31.8,17.4,38.2,,Hospital B
+56.41,Sano,64,6.9,Fumador,46.6,17.7,,,Hospital C
+45.96,Sano,46,0.0,No fumador,32.4,17.7,38.8,Ninguno,Hospital C
+74.33,Cancer,70,14.0,Exfumador,72.3,18.3,44.7,Ninguno,Hospital C
+47.12,Sano,49,0.0,No fumador,39.8,12.1,31.3,Leve,Hospital C
+43.63,Sano,53,5.7,Exfumador,43.6,13.5,40.1,,Hospital B
+39.73,Sano,65,53.6,Fumador,29.5,15.8,41.2,Leve,Hospital A
+78.21,Cancer,67,10.4,Exfumador,66.7,22.0,48.4,,Hospital C
+38.15,Sano,53,28.0,Fumador,41.6,14.1,32.8,,Hospital B
+43.7,Sano,41,0.0,No fumador,38.9,15.5,39.0,,Hospital B
+48.1,Sano,60,109.0,Fumador,40.5,11.9,38.6,Leve,Hospital C
+67.13,Cancer,50,18.1,Exfumador,53.5,24.6,49.0,Grave,Hospital A
+43.05,Sano,72,0.0,No fumador,43.3,16.5,38.3,,Hospital B
+61.27,Cancer,69,13.8,Exfumador,59.3,24.0,48.0,Leve,Hospital A
+59.85,Cancer,64,9.1,Exfumador,61.7,17.6,42.1,Moderado,Hospital B
+41.17,Sano,55,0.0,No fumador,33.1,17.4,39.9,Ninguno,Hospital A
+69.52,Cancer,55,3.0,Exfumador,66.6,23.1,51.6,,Hospital A
+29.75,Sano,52,8.6,Exfumador,25.5,13.3,37.1,,Hospital A
+76.23,Cancer,65,11.1,Fumador,75.6,21.0,44.8,,Hospital B
+71.45,Cancer,65,31.9,Exfumador,64.0,22.2,,,Hospital C
+32.01,Sano,55,14.0,Exfumador,24.8,15.5,41.0,Ninguno,Hospital B
+42.07,Sano,49,24.1,Exfumador,27.2,14.2,39.5,Ninguno,Hospital C
+67.0,Cancer,66,5.9,Exfumador,70.6,19.3,42.2,,Hospital B
+27.81,Sano,63,0.0,No fumador,18.2,12.2,30.4,Ninguno,Hospital A
+53.48,Sano,44,0.0,No fumador,38.7,16.5,42.0,,Hospital C
+28.77,Sano,54,0.0,No fumador,19.5,16.4,40.4,Ninguno,Hospital A
+46.72,Sano,47,4.9,Exfumador,33.5,12.1,36.8,,Hospital C
+63.64,Cancer,77,16.8,Exfumador,69.9,17.4,46.9,Moderado,Hospital A
+46.32,Sano,39,0.0,No fumador,37.2,15.2,39.4,Ninguno,Hospital C
+30.69,Sano,48,4.4,Exfumador,33.7,12.7,35.3,Leve,Hospital A
+49.46,Sano,56,0.0,No fumador,46.1,12.3,33.3,,Hospital C
+73.22,Cancer,64,16.3,Fumador,75.5,22.6,47.2,,Hospital B
+48.94,Sano,52,0.0,No fumador,40.3,13.8,38.3,Leve,Hospital C
+67.18,Cancer,50,70.5,Fumador,63.4,21.1,46.4,Grave,Hospital A
+40.1,Sano,70,0.0,No fumador,34.7,16.2,44.9,Moderado,Hospital B
+73.19,Cancer,63,16.8,Fumador,55.0,22.0,48.5,Ninguno,Hospital C
+36.3,Sano,33,2.3,Exfumador,32.6,15.4,39.4,Ninguno,Hospital B
+46.23,Sano,57,0.0,No fumador,35.2,16.9,39.7,Leve,Hospital B
+53.04,Sano,48,1.4,Exfumador,39.9,16.0,41.1,,Hospital C
+67.71,Cancer,71,5.2,Fumador,78.7,20.3,43.1,Moderado,Hospital B
+65.75,Cancer,65,54.4,Fumador,74.4,21.5,47.2,Grave,Hospital B
+49.34,Sano,55,6.3,Exfumador,35.5,20.0,46.2,Leve,Hospital B
+81.27,Cancer,54,106.8,Fumador,69.0,25.4,50.7,,Hospital C
+68.78,Cancer,61,29.7,Exfumador,63.7,24.7,48.8,Grave,Hospital A
+33.88,Sano,61,0.0,No fumador,38.0,11.5,29.8,Leve,Hospital A
+53.25,Sano,59,38.4,Exfumador,38.1,15.5,42.7,,Hospital C
+42.06,Sano,52,0.0,No fumador,20.4,14.8,40.0,Leve,Hospital C
+33.8,Sano,70,21.6,Exfumador,28.4,15.9,41.4,Ninguno,Hospital B
+62.74,Cancer,62,35.8,Fumador,61.8,19.8,40.9,,Hospital B
+62.45,Cancer,42,4.8,Exfumador,65.9,19.3,47.6,Grave,Hospital A
+73.69,Cancer,64,10.2,Exfumador,78.6,25.8,50.5,Moderado,Hospital A
+30.65,Sano,53,17.4,Exfumador,29.2,14.2,37.6,,Hospital B
+44.67,Sano,55,0.0,No fumador,44.0,16.2,38.0,,Hospital B
+65.99,Cancer,79,45.2,Fumador,66.8,24.0,45.1,,Hospital B
+74.52,Cancer,73,3.3,Exfumador,76.6,22.5,,,Hospital A
+84.1,Cancer,62,20.0,Fumador,76.1,22.6,51.2,Grave,Hospital C
+73.79,Cancer,55,0.0,No fumador,76.2,18.0,42.3,Leve,Hospital C
+67.73,Cancer,85,21.9,Fumador,55.9,22.0,45.6,Grave,Hospital C
+32.36,Sano,63,0.0,No fumador,32.8,14.2,37.4,Leve,Hospital B
+35.23,Sano,56,9.3,Exfumador,30.1,14.9,38.3,Ninguno,Hospital A
+71.2,Cancer,64,3.8,Exfumador,70.7,21.9,44.2,Moderado,Hospital C
+82.95,Cancer,66,75.4,Fumador,72.5,25.8,50.9,Leve,Hospital C
+36.8,Sano,57,19.5,Fumador,36.0,15.0,39.6,Moderado,Hospital A
+42.95,Sano,59,0.0,No fumador,28.0,14.6,41.3,,Hospital C
+69.15,Cancer,60,0.0,No fumador,56.1,21.9,47.2,,Hospital C
+50.53,Sano,55,0.0,No fumador,42.5,14.3,34.5,Ninguno,Hospital C
+50.52,Sano,59,4.1,Exfumador,36.0,14.2,39.2,Leve,Hospital C
+31.31,Sano,52,36.0,Exfumador,31.8,13.6,,,Hospital B
+69.32,Cancer,65,63.8,Fumador,54.3,23.5,52.5,Grave,Hospital B
+76.91,Cancer,62,11.5,Exfumador,73.1,20.8,49.5,Grave,Hospital C
+41.86,Sano,69,0.0,No fumador,27.0,13.3,41.0,Ninguno,Hospital C
+75.28,Cancer,43,15.9,Fumador,77.0,23.1,47.2,Leve,Hospital A
+45.57,Sano,40,0.0,No fumador,37.8,13.3,42.3,Leve,Hospital A
+33.24,Sano,54,4.7,Fumador,32.6,13.2,38.1,,Hospital B
+83.4,Cancer,47,0.0,No fumador,80.9,23.6,53.2,Moderado,Hospital C
+71.84,Cancer,61,33.9,Fumador,62.8,19.0,42.6,Leve,Hospital C
+54.57,Cancer,61,6.4,Exfumador,61.4,17.5,41.4,Moderado,Hospital A
+53.98,Cancer,53,10.0,Exfumador,60.3,16.4,41.5,Moderado,Hospital B
+29.08,Sano,36,33.8,Exfumador,27.5,13.4,37.8,,Hospital B
+48.65,Sano,49,6.0,Exfumador,33.1,16.4,,,Hospital C
+40.38,Sano,31,32.9,Fumador,34.2,12.7,36.0,,Hospital C
+48.23,Sano,39,0.0,No fumador,37.5,13.1,40.0,Ninguno,Hospital C
+36.95,Sano,60,0.0,No fumador,34.0,13.8,39.7,Ninguno,Hospital B
+62.44,Cancer,70,40.1,Fumador,63.1,21.5,46.2,Moderado,Hospital B
+42.57,Sano,57,24.6,Exfumador,30.8,17.0,43.2,Ninguno,Hospital A
+71.67,Cancer,60,9.4,Exfumador,76.2,21.5,45.5,Grave,Hospital A
+80.68,Cancer,68,0.0,No fumador,79.1,22.1,53.3,Grave,Hospital C
+76.43,Cancer,54,0.0,No fumador,73.5,20.6,39.0,Moderado,Hospital C
+56.57,Sano,43,19.8,Fumador,47.1,16.1,42.2,Leve,Hospital C
+39.66,Sano,67,0.0,No fumador,22.6,13.8,33.5,Leve,Hospital C
+29.58,Sano,61,0.0,No fumador,30.6,11.0,34.1,Leve,Hospital B
+42.71,Sano,51,0.0,No fumador,33.5,14.2,38.1,,Hospital C
+75.28,Cancer,68,8.5,Exfumador,61.2,22.9,52.1,,Hospital C
+43.51,Sano,55,0.0,No fumador,26.6,15.0,,Ninguno,Hospital C
+38.73,Sano,35,0.0,No fumador,36.7,14.9,42.4,Ninguno,Hospital A
+64.67,Cancer,55,0.0,No fumador,66.9,21.9,44.2,,Hospital B
+34.77,Sano,47,13.7,Exfumador,34.3,12.4,39.6,Ninguno,Hospital A
+78.16,Cancer,69,28.8,Exfumador,76.5,22.3,46.5,,Hospital C
+60.6,Cancer,62,18.8,Fumador,66.9,19.0,44.0,,Hospital B
+59.87,Cancer,67,1.2,Fumador,63.0,18.7,42.7,Moderado,Hospital A
+45.23,Sano,59,19.7,Exfumador,29.7,13.0,40.2,Leve,Hospital C
+39.57,Sano,48,0.0,No fumador,34.9,14.5,41.4,Leve,Hospital B
+52.45,Cancer,63,10.8,Exfumador,56.6,16.1,41.6,Moderado,Hospital B
+32.66,Sano,66,0.0,No fumador,34.2,13.8,35.0,,Hospital A
+88.96,Cancer,72,34.0,Fumador,81.2,24.1,47.9,Grave,Hospital C
+63.31,Cancer,58,5.0,Fumador,64.8,20.3,42.8,,Hospital B
+68.34,Cancer,53,15.0,Fumador,67.7,19.8,39.1,,Hospital C
+47.45,Sano,59,18.6,Exfumador,37.4,17.5,45.3,Leve,Hospital B
+49.56,Sano,57,2.9,Exfumador,33.5,16.5,40.2,,Hospital C
+57.36,Cancer,54,14.8,Exfumador,64.7,18.1,42.0,Grave,Hospital B
+34.16,Sano,59,0.0,No fumador,28.2,13.8,41.6,Ninguno,Hospital B
+48.96,Sano,62,10.0,Exfumador,39.0,16.0,39.2,Ninguno,Hospital C
+50.87,Sano,48,12.4,Fumador,42.4,16.7,39.1,Ninguno,Hospital B
+58.06,Cancer,66,4.8,Exfumador,65.5,16.1,40.0,,Hospital A
+53.69,Cancer,63,9.4,Fumador,55.4,18.0,39.9,Leve,Hospital A
+41.71,Sano,72,0.0,No fumador,26.8,13.6,38.5,,Hospital C
+45.09,Sano,47,0.0,No fumador,34.0,17.6,41.3,,Hospital B
+79.09,Cancer,64,0.0,No fumador,69.6,23.6,47.9,,Hospital C
+66.52,Cancer,73,10.8,Exfumador,69.7,21.9,45.7,Leve,Hospital A
+34.17,Sano,47,11.8,Exfumador,32.8,11.9,35.4,,Hospital A
+37.52,Sano,49,0.0,No fumador,37.8,13.7,38.0,,Hospital A
+64.56,Cancer,61,17.3,Fumador,57.6,25.5,50.0,Grave,Hospital B
+61.01,Cancer,64,8.8,Fumador,71.7,18.7,42.6,,Hospital B
+64.42,Cancer,66,32.1,Fumador,53.7,22.4,47.6,,Hospital B
+63.87,Cancer,50,20.0,Exfumador,69.3,19.0,43.4,,Hospital B
+40.81,Sano,53,0.0,No fumador,38.3,11.0,34.7,Ninguno,Hospital C
+33.73,Sano,72,0.0,No fumador,33.1,13.6,35.9,Leve,Hospital B
+74.28,Cancer,65,36.4,Fumador,69.8,23.4,51.4,,Hospital B
+74.61,Cancer,63,83.8,Fumador,66.5,21.8,47.3,Grave,Hospital C
+74.72,Cancer,64,20.2,Fumador,76.6,25.9,50.5,Grave,Hospital B
+63.08,Cancer,67,58.0,Fumador,60.6,20.8,46.8,Grave,Hospital B
+57.35,Sano,59,0.0,No fumador,36.0,19.3,44.0,Ninguno,Hospital C
+40.42,Sano,44,5.7,Exfumador,29.5,12.3,31.8,Leve,Hospital C
+61.59,Cancer,66,0.0,No fumador,61.9,20.8,46.8,Leve,Hospital A
+78.3,Cancer,56,11.7,Fumador,68.4,21.8,44.5,,Hospital C
+64.44,Cancer,67,0.0,No fumador,71.5,17.7,44.7,,Hospital B
+67.93,Cancer,50,25.6,Fumador,74.7,18.0,42.1,Moderado,Hospital A
+64.77,Cancer,72,66.7,Fumador,55.2,23.0,50.4,Grave,Hospital B
+37.67,Sano,67,8.0,Exfumador,34.6,12.2,34.5,,Hospital C
+44.22,Sano,42,0.0,No fumador,37.5,15.0,39.4,Ninguno,Hospital B
+39.93,Sano,40,0.0,No fumador,41.2,12.9,39.9,,Hospital A
+34.11,Sano,55,0.0,No fumador,30.4,13.2,36.5,,Hospital B
+35.63,Sano,62,0.0,No fumador,36.4,15.3,38.1,,Hospital A
+32.54,Sano,68,0.0,No fumador,24.5,13.7,39.4,Leve,Hospital A
+46.24,Sano,49,4.9,Fumador,42.3,15.2,41.1,Ninguno,Hospital A
+36.68,Sano,63,19.7,Exfumador,26.5,14.2,37.0,,Hospital A
+36.11,Sano,53,0.0,No fumador,29.7,14.6,33.8,,Hospital A
+37.08,Sano,51,0.0,No fumador,30.4,15.3,38.1,Leve,Hospital A
+27.93,Sano,61,0.0,No fumador,24.8,13.9,39.7,Leve,Hospital B
+68.55,Cancer,65,22.0,Fumador,64.0,24.1,47.8,,Hospital A
+34.66,Sano,39,0.0,No fumador,35.3,13.5,37.5,,Hospital B
+48.37,Sano,66,29.2,Fumador,32.9,16.7,39.6,Leve,Hospital C
+27.11,Sano,65,0.0,No fumador,24.8,14.7,34.1,Leve,Hospital B
+71.62,Cancer,57,12.2,Fumador,80.4,20.9,44.3,,Hospital B
+39.48,Sano,57,25.4,Fumador,37.3,15.2,41.2,Ninguno,Hospital A
+73.02,Cancer,56,2.3,Exfumador,70.0,27.0,47.1,Grave,Hospital A
+34.79,Sano,55,76.2,Fumador,29.2,15.4,40.3,Leve,Hospital A
